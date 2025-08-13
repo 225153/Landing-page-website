@@ -182,6 +182,77 @@ header {
 .feature-item{
     text-align: center;
 }
+.feature-item>p>a{
+    text-decoration: none;
+    color: #0066ff;
+    font-weight: 600;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+
+.business{
+    background-color: white;
+    padding: 50px 60px;
+}
+.grow{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 100%;
+    margin-top: 30px;
+}
+.grow-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+.number-one{
+    background-color: #e8effb;
+    padding: 24px 32px;
+    border-radius: 48px;
+    color: #3f78e0;
+    font-weight: bold;
+    font-size: 24px;
+}
+.number-two{
+    background-color: #fff6e5;
+    padding: 24px 32px;
+    border-radius: 48px;
+    color: #fdb52a;
+    font-weight: bold;
+    font-size: 24px;
+}
+.number-three{
+    background-color: #feebed;
+    padding: 24px 32px;
+    border-radius: 48px;
+    color: #fa5b68;
+    font-weight: bold;
+    font-size: 24px;
+}
+.grow-text>h2{
+    color: #0a1425;
+    font-size: 40px;
+    margin-top: 32px;}
+
+.text-blue{
+    color: #0066ff;
+}
+.text-orange{
+    color: #fdb52a;
+}
+.text-red{
+    color: #fa5b68;
+}
+.grow-image{
+    text-align: center;
+}
+
+
+
 
 
 
@@ -204,9 +275,18 @@ header {
     .hero-text {
         align-items: center;
     }
-    .bottom-features{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
+    .bottom-features {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .grow {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+    .grow-text {
+        align-items: center;
+    }
 }
